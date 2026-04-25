@@ -1,0 +1,15 @@
+{
+    
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "ai-contract",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "/Users/henrikschmidt/VSCodeProjects/ai_contract/src/main.py",
+            "console": "integratedTerminal",
+            "python": "/Users/henrikschmidt/opt/anaconda3/envs/ai_contract/bin/python",
+            "args": ["--filename=Smarket Solutions GmbH.pdf"],
+        }
+    ]
+}

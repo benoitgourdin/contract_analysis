@@ -1,0 +1,14 @@
+openai
+torch
+PyPDF2
+ollama
+pyyaml
+beautifulsoup4
+lxml
+python-dotenv
+numpy
+easyocr
+pdf2image
+fastapi
+uvicorn
+python-multipart
